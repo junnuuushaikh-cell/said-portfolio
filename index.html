@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shaikh Mohammad Said — BSc IT student and aspiring Python Developer.">
+<title>Shaikh Mohammad Said | Python Developer</title>
+<style>
+:root{--bg:#070b12;--panel:#0e1624;--panel2:#111c2d;--text:#eaf2ff;--muted:#9aa9bf;--blue:#168bff;--cyan:#50c8ff;--line:rgba(83,159,255,.18);--shadow:0 18px 55px rgba(0,0,0,.28)}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;transition:background .3s,color .3s}
+body.light{--bg:#f4f8ff;--panel:#fff;--panel2:#eaf2ff;--text:#102038;--muted:#52647d;--line:rgba(20,100,220,.16);--shadow:0 18px 55px rgba(25,65,120,.12)}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-weight:800;font-size:1.1rem;letter-spacing:.4px}.logo span{color:var(--blue)}
+.navlinks{display:flex;align-items:center;gap:24px}.navlinks a{font-size:.9rem;color:var(--muted);transition:.2s}.navlinks a:hover{color:var(--blue)}
+.actions{display:flex;gap:10px;align-items:center}.iconbtn,.menuBtn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:12px;padding:9px 12px;cursor:pointer}
+.menuBtn{display:none}
+.hero{min-height:calc(90vh - 74px);display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:40px;padding:70px 0}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:.76rem}
+.dot{width:8px;height:8px;background:#28d17c;border-radius:50%;box-shadow:0 0 14px #28d17c}
+h1{font-size:clamp(2.7rem,6vw,5.1rem);line-height:1.06;letter-spacing:-2px;margin:18px 0}
+h1 .blue{color:var(--blue)}.lead{font-size:1.12rem;color:var(--muted);max-width:620px}
+.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:transform .2s,box-shadow .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(120deg,#0875ee,#21b4ff);color:white;border:0;box-shadow:0 8px 24px rgba(22,139,255,.24)}.secondary{background:var(--panel);color:var(--text)}
+.heroCard{position:relative;background:linear-gradient(145deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow);max-width:390px;margin:auto;width:100%}
+.avatar{width:190px;height:190px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;font-size:3rem;font-weight:800;color:white;background:radial-gradient(circle at 30% 25%,#59caff,#0875ee 55%,#091c3c);border:5px solid rgba(80,200,255,.18);box-shadow:0 0 40px rgba(22,139,255,.25)}
+.heroCard h3{text-align:center;font-size:1.35rem}.heroCard p{text-align:center;color:var(--muted)}
+.miniStats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px;text-align:center}.stat b{display:block;color:var(--blue);font-size:1.2rem}.stat small{color:var(--muted)}
+section{padding:82px 0}.sectionHead{margin-bottom:32px}.sectionHead .eyebrow{margin-bottom:9px}.sectionHead h2{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-1px}.sectionHead p{color:var(--muted);max-width:650px;margin-top:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:var(--shadow)}
+.card h3{margin-bottom:12px}.card p{color:var(--muted)}
+.aboutText p+p{margin-top:13px}.infoGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.info{background:var(--panel2);padding:12px;border-radius:12px;font-size:.92rem}.info strong{display:block;color:var(--blue);font-size:.78rem;margin-bottom:3px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.skill{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:15px;transition:.25s}
+.skill:hover{transform:translateY(-4px);border-color:var(--blue)}.skill .symbol{color:var(--blue);font-weight:900;font-size:1.1rem}.skill h3{font-size:1rem;margin:7px 0}.skill p{font-size:.85rem;color:var(--muted)}
+.timeline{border-left:2px solid var(--blue);padding-left:24px;margin-left:8px}.timelineItem{position:relative;padding-bottom:22px}.timelineItem:before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 12px var(--blue)}.timelineItem h3{font-size:1.12rem}.timelineItem p{color:var(--muted)}.tag{display:inline-block;color:var(--cyan);background:rgba(22,139,255,.1);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:.78rem;margin:5px 5px 0 0}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project{overflow:hidden}.projectTop{height:130px;border-radius:14px;background:linear-gradient(135deg,#061a36,#0875ee 55%,#50c8ff);display:flex;align-items:center;justify-content:center;color:white;font-size:2.3rem;font-weight:900;letter-spacing:2px;margin-bottom:18px}.project h3{font-size:1.2rem}.project p{margin:8px 0 15px}.projectLinks{display:flex;gap:12px;flex-wrap:wrap}.projectLinks a{color:var(--cyan);font-weight:700;font-size:.9rem}
+.contactGrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px}.contactList{display:grid;gap:12px}.contactItem{padding:14px;background:var(--panel2);border:1px solid var(--line);border-radius:13px}.contactItem small{display:block;color:var(--muted)}.contactItem strong{overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-align:center;font-size:.9rem}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:74px;left:0;right:0;padding:18px 4%;background:var(--panel);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menuBtn{display:inline-block}.hero{grid-template-columns:1fr;min-height:auto;padding:55px 0}.heroCard{max-width:340px}.skills{grid-template-columns:repeat(2,1fr)}.grid2,.contactGrid{grid-template-columns:1fr}}
+@media(max-width:560px){h1{letter-spacing:-1px}.skills,.projects{grid-template-columns:1fr}.infoGrid{grid-template-columns:1fr}.heroBtns .btn{width:100%}.hero{gap:35px}.nav{height:68px}.navlinks{top:68px}section{padding:62px 0}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="logo" href="#home">Said<span>.</span></a>
+<nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<div class="actions"><button class="iconbtn" id="themeBtn" aria-label="Toggle theme">☀️</button><button class="menuBtn" id="menuBtn" aria-label="Open navigation">☰</button></div>
+</div></header>
+<main>
+<section class="container hero" id="home">
+<div class="reveal">
+<span class="eyebrow"><span class="dot"></span> BSc IT Student · Aspiring Developer</span>
+<h1>Shaikh Mohammad<br><span class="blue">Said</span></h1>
+<p class="lead">I’m an aspiring Python Developer focused on building useful applications, learning backend technologies, and turning ideas into clean, practical code.</p>
+<div class="heroBtns"><a class="btn primary" href="#projects">Explore Projects ↗</a><a class="btn secondary" href="#contact">Contact Me</a><a class="btn secondary" href="assets/resume.pdf" download>Download Resume ↓</a></div>
+<p style="color:var(--muted);font-size:.9rem">📍 Bhiwandi, Maharashtra, India</p>
+</div>
+<div class="heroCard reveal"><img class="avatar" src="assets/profile.jpg" alt="Shaikh Mohammad Said wearing a black suit"><h3>Python Developer</h3><p>Learning · Building · Improving</p><div class="miniStats"><div class="stat"><b> BSc IT</b><small>Student</small></div><div class="stat"><b>Python</b><small>Career Focus</small></div></div></div>
+</section>
+<section id="about"><div class="container reveal"><div class="sectionHead"><span class="eyebrow">A little about me</span><h2>About Me</h2><p>Curious, consistent, and focused on growing my skills in software development.</p></div>
+<div class="grid2"><div class="card aboutText"><p>I'm <strong>Shaikh Mohammad Said</strong>, a BSc IT student with an interest in Python programming, backend development, and web development. I enjoy learning how software works and practicing by creating projects.</p><p>My goal is to strengthen my fundamentals, write readable code, and work toward an opportunity as a Python Developer. This portfolio highlights my learning journey and projects.</p></div><div class="card"><h3>Career Objective</h3><p>To begin my career in software development as a Python Developer, contribute to real-world projects, and continuously develop my programming and problem-solving skills.</p><div class="infoGrid"><div class="info"><strong>Current Study</strong>BSc Information Technology</div><div class="info"><strong>Focus</strong>Python & Backend</div><div class="info"><strong>Location</strong>Bhiwandi, Maharashtra</div><div class="info"><strong>Availability</strong>Open to learning opportunities</div></div></div></div></div></section>
+<section id="skills"><div class="container reveal"><div class="sectionHead"><span class="eyebrow">My toolkit</span><h2>Technical Skills</h2><p>Skills I’m learning and using while developing my foundation.</p></div><div class="skills">
+<div class="skill"><span class="symbol">Py</span><h3>Python</h3><p>Programming fundamentals, scripts and problem-solving</p></div>
+<div class="skill"><span class="symbol">DB</span><h3>SQL</h3><p>Queries, tables and database fundamentals</p></div>
+<div class="skill"><span class="symbol">H5</span><h3>HTML</h3><p>Semantic structure and page layout</p></div>
+<div class="skill"><span class="symbol">CSS</span><h3>CSS</h3><p>Responsive layouts, styling and UI design</p></div>
+<div class="skill"><span class="symbol">JS</span><h3>JavaScript · Basic</h3><p>DOM basics and interactive features</p></div>
+<div class="skill"><span class="symbol">Fl</span><h3>Flask</h3><p>Python web framework fundamentals</p></div>
+<div class="skill"><span class="symbol">API</span><h3>REST APIs</h3><p>Understanding API concepts and requests</p></div>
+<div class="skill"><span class="symbol">Git</span><h3>Git</h3><p>Version control basics</p></div>
+<div class="skill"><span class="symbol">GH</span><h3>GitHub</h3><p>Repositories and project sharing</p></div>
+</div></div></section>
+<section id="education"><div class="container reveal"><div class="sectionHead"><span class="eyebrow">Academic background</span><h2>Education</h2></div><div class="card"><div class="timeline"><div class="timelineItem"><span class="tag">2026–2027</span><h3>Bachelor of Science in Information Technology (BSc IT)</h3><p><strong>Swayam Siddhi Mitra Sangh's Night Degree College</strong></p><p>Bhiwandi, Maharashtra</p><p>Expected Graduation: 2027</p></div></div><p style="font-size:.85rem;color:var(--muted)">College, university and academic details can be edited in this website’s HTML file.</p></div></div></section>
+<section id="projects"><div class="container reveal"><div class="sectionHead"><span class="eyebrow">What I’ve been working on</span><h2>Projects</h2><p>Projects and practice work. Add more repositories as you build them.</p></div><div class="projects">
+<div class="card project"><div class="projectTop">PORTFOLIO</div><h3>Personal Portfolio Website</h3><p>A responsive portfolio website to introduce myself, present my skills and projects, and make it easy to contact me.</p><div class="projectLinks"><a href="#home">Live preview · This page ↗</a><a href="https://github.com/junnuuushaikh-cell" target="_blank" rel="noopener">GitHub Profile ↗</a></div></div>
+<div class="card project"><div class="projectTop">PYTHON</div><h3>Python Practice & Development</h3><p>My GitHub repository for development and practice work. Explore the code and repository details for the projects available there.</p><div class="projectLinks"><a href="https://github.com/junnuuushaikh-cell/siduuufitness" target="_blank" rel="noopener">View Repository ↗</a><a href="https://github.com/junnuuushaikh-cell" target="_blank" rel="noopener">More on GitHub ↗</a></div></div>
+</div></div></section>
+<section id="contact"><div class="container reveal"><div class="sectionHead"><span class="eyebrow">Let’s connect</span><h2>Contact</h2><p>Feel free to reach out for collaboration, project discussions, or learning opportunities.</p></div><div class="contactGrid"><div class="card"><h3>Contact Information</h3><div class="contactList" style="margin-top:16px"><a class="contactItem" href="tel:+919226460424"><small>Phone</small><strong>+91 92264 60424</strong></a><a class="contactItem" href="mailto:sidduuushaikh1@gmail.com"><small>Email</small><strong>sidduuushaikh1@gmail.com</strong></a><div class="contactItem"><small>Location</small><strong>Bhiwandi, Maharashtra, India</strong></div></div></div><div class="card"><h3>Online Profiles</h3><p style="margin:8px 0 18px">Connect with me on these platforms.</p><div class="contactList"><a class="contactItem" href="https://github.com/junnuuushaikh-cell" target="_blank" rel="noopener"><small>GitHub</small><strong>github.com/junnuuushaikh-cell ↗</strong></a><a class="contactItem" href="https://www.linkedin.com/in/junnuuu-shaikh-0b7a9b420" target="_blank" rel="noopener"><small>LinkedIn</small><strong>View LinkedIn Profile ↗</strong></a><a class="btn primary" href="https://wa.me/919226460424" target="_blank" rel="noopener">Message on WhatsApp ↗</a></div></div></div></div></section>
+</main>
+<footer><div class="container">© <span id="year"></span> Shaikh Mohammad Said · Built with HTML, CSS & JavaScript</div></footer>
+<script>
+const themeBtn=document.getElementById('themeBtn'),menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+themeBtn.addEventListener('click',()=>{document.body.classList.toggle('light');themeBtn.textContent=document.body.classList.contains('light')?'🌙':'☀️';});
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
